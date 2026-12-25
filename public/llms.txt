@@ -1,0 +1,7 @@
+# PROJECT X — AI That Builds Playable 3D Worlds
+
+> Next.js + Three.js interactive 3D world-building and real-time simulation platform. Generate structured WorldBlueprints from natural language, explore in WebGL with autonomous NPCs, and issue live reality-patching commands with zero API keys required in Demo Mode.
+
+- Live App: https://tejapriyan-project-x.vercel.app/
+- Repository: https://github.com/TejaPriyan/project-x
+- Author: Teja Priyan (https://github.com/TejaPriyan)
