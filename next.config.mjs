@@ -1,6 +1,9 @@
 /** @type {import('next').NextConfig} */
+const isStaticExport = process.env.NEXT_EXPORT === '1';
+
 const nextConfig = {
   poweredByHeader: false,
+  ...(isStaticExport ? { output: 'export', trailingSlash: true, images: { unoptimized: true } } : {}),
   async headers() {
     return [
       {
